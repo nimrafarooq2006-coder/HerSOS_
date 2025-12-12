@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HerSOS - Safety Alert</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>HerSOS</h1>
+    </header>
+
+    <main>
+        <div id="status-message">Ready to help. Stay safe.</div>
+        
+        <button id="emergency-button" onclick="triggerEmergency()">
+            PRESS FOR HELP
+        </button>
+
+        <section id="contacts-section">
+            <h2>Your Emergency Contacts</h2>
+            <ul id="contact-list">
+                <li>Mom (123-456-7890)</li>
+                <li>Friend (987-654-3210)</li>
+            </ul>
+            <p class="note">⚠️ **Note:** This is a demo. In a real app, these alerts would be sent via a secure server/API.</p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 HerSOS
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

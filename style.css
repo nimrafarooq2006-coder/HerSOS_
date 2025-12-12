@@ -1,0 +1,110 @@
+/* Color Palette */
+:root {
+    --light-pink: #FFC0CB; /* Light Pink (for background) */
+    --dark-pink: #C71585;  /* Dark Pink/Deep Magenta (for accents/text) */
+    --white: #FFFFFF;
+    --red-alert: #FF4500;  /* For emergency state */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--light-pink);
+    color: var(--dark-pink);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: var(--dark-pink);
+    color: var(--white);
+    padding: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+main {
+    flex-grow: 1;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#status-message {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    font-weight: bold;
+}
+
+#emergency-button {
+    background-color: var(--dark-pink);
+    color: var(--white);
+    border: none;
+    border-radius: 50%; /* Make it round */
+    width: 200px; /* Size of the button */
+    height: 200px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.1s;
+    /* Make the text vertically and horizontally centered */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#emergency-button:hover {
+    background-color: var(--red-alert); /* Turn red on hover for urgency */
+    transform: scale(1.05);
+}
+
+#emergency-button:active {
+    transform: scale(0.98);
+}
+
+/* Contacts Section Styling */
+#contacts-section {
+    margin-top: 3rem;
+    padding: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+}
+
+#contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+#contact-list li {
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    border-bottom: 1px dashed var(--dark-pink);
+}
+
+.note {
+    font-size: 0.8rem;
+    color: var(--red-alert);
+    margin-top: 1rem;
+}
+
+footer {
+    padding: 1rem 0;
+    background-color: var(--dark-pink);
+    color: var(--white);
+    font-size: 0.8rem;
+    margin-top: auto; /* Pushes the footer to the bottom */
+}
